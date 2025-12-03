@@ -14,5 +14,7 @@ sudo apt upgrade
 pip install opencv-python
 pip install tensorflow
 pip install mediapipe
+pip install pytorch
+pip install torchvision
 ```
 ...
