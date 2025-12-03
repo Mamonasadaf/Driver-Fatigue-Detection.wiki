@@ -6,8 +6,8 @@
 
 ## Installation Steps
 ```bash
+
 # Update system
-sudo apt update
 sudo apt upgrade
 
 # Install Python dependencies
