@@ -10,17 +10,21 @@ This project builds upon recent advancements in computer vision and edge computi
 ## 2. Key Research Papers Analyzed
 
 ### A. The State-of-the-Art
-* **Paper:** *State_of_art.pdf*
+* **Paper:** *AReal-Time Embedded System for Driver Drowsiness Detection
+Based on Visual Analysis of the Eyes and Mouth Using
+Convolutional Neural Network and Mouth Aspect Ratio*
 * **Focus:** Review of modern deep learning techniques for fatigue detection.
 * **Key Insight:** While end-to-end CNNs offer high accuracy, they often suffer from latency on edge devices. Hybrid models that use lightweight feature extractors (like landmarks) before classification offer a better speed/accuracy trade-off.
 
 ### B. Primary Reference Paper
-* **Paper:** *main_paper1.pdf*
+* **Paper:** *Real-time Tiredness Detection System using Nvidia Jetson Nano 
+and OpenCV*
 * **Methodology:** Implementation of Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR).
 * **Relevance:** This paper provided the mathematical foundation for our geometric calculations. It demonstrated that `EAR < 0.25` is a robust threshold for detecting microsleeps.
 
 ### C. Survey of Methodologies
-* **Paper:** *survey.paper.pdf*
+* **Paper:** *A Survey on Drowsiness Detection– Modern
+Applications and Methods*
 * **Comparison:** Compared SVM, Random Forest, and CNN classifiers.
 * **Finding:** CNNs vastly outperform traditional ML classifiers in varying lighting conditions (e.g., night driving with IR illumination), which justified our decision to train a custom CNN for the project.
 
