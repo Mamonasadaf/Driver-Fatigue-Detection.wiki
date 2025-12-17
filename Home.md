@@ -1,36 +1,36 @@
 <div align="center">
 
 # 🚘 Driver Fatigue Detection System
-### Real-time Computer Vision Project | Final Year Design
+### Real-time Drowsiness Monitoring on Edge AI
 
-![Status](https://img.shields.io/badge/Project_Status-On_Track-success?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Hardware-Jetson_Nano-blue?style=for-the-badge)
-![Domain](https://img.shields.io/badge/Domain-Computer_Vision-blueviolet?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/Hardware-Jetson_Nano_4GB-green?style=for-the-badge&logo=nvidia)
+![Camera](https://img.shields.io/badge/Sensor-Raspberry_Pi_Cam_V2-red?style=for-the-badge&logo=raspberrypi)
+![Status](https://img.shields.io/badge/Status-Presentation_Ready-blue?style=for-the-badge)
 
 <br>
 </div>
 
 ---
 
-## 📌 Project Abstract
-This system utilizes computer vision and facial landmark detection to monitor driver alertness in real-time. Designed for embedded systems like the **Jetson Nano**, it analyzes the **Eye Aspect Ratio (EAR)** to detect drowsiness and prevent potential road accidents.
+## 📌 Executive Summary
+This project implements a robust driver safety system using computer vision. Deployed on the **NVIDIA Jetson Nano**, it processes video feeds in real-time to identify signs of fatigue (drowsiness) and triggers immediate alerts to prevent accidents.
 
 ---
 
-## 🧭 Project Deliverables & Documentation
+## 🧭 Project Portal
 
-Access the core project files, research papers, and architectural diagrams below.
+Select a module below to view detailed documentation.
 
-| **📚 Literature & Research** | **🧠 System Engineering** |
+| **🛠️ Hardware & Architecture** | **📊 Results & Performance** |
 | :--- | :--- |
-| *Foundational research and state-of-the-art analysis.*<br><br>📄 **[State of Art Paper](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/3%20main%20papers/State%20of%20art.pdf)**<br>📄 **[Survey Paper](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/3%20main%20papers/survey.paper.pdf)**<br>📄 **[Reference Paper 1](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/3%20main%20papers/main_paper1.pdf)** | *Design logic, flowcharts, and hardware specs.*<br><br>📐 **[[System Architecture]]**<br>🖼️ **[System Flow Diagram](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Ongoing%20Documentation/Flow_diagram.png)**<br>⚡ **[Jetson Nano Implementation](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Ongoing%20Documentation/Jetson_Nano_Drowsiness_Fea...)** |
+| *Details on the Jetson Nano integration and system logic.*<br><br>🖥️ **[[Hardware Architecture]]**<br>*(Jetson Nano 4GB + Pi Cam V2)*<br><br>📐 **[[System Architecture]]**<br>*(Flowcharts & Logic)* | *Testing metrics, accuracy graphs, and outcomes.*<br><br>📈 **[View Results Folder](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Results)**<br>✅ **[[Simulation & Testing]]** |
 
-| **📑 Formal Reports** | **📅 Project Management** |
+| **📚 Documentation & Research** | **🚀 Project Significance** |
 | :--- | :--- |
-| *Submission documents and reviews.*<br><br>📝 **[Feasibility Report](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/Feasibility_Report.docx)**<br>📖 **[Literature Review](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/Literature%20review.%20(1).pdf)** | *Timeline tracking and progress logs.*<br><br>📓 **[Development Logbook](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/logbook.md)**<br>📊 **[[Results & Testing]]** |
+| *Academic background and process logs.*<br><br>📂 **[[Documentation Hub]]**<br>*(Literature Review, Logs, Survey)*<br><br>📓 **[Development Logbook](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/logbook.md)** | *Why this project matters and how it compares to others.*<br><br>🌍 **[[Impact & Usage]]**<br>*(Applications & Comparison)*<br><br>💾 **[[Dataset Explanation]]** |
 
 ---
 
 <div align="center">
-<i>Department of Computer Engineering | 2025</i>
+<i>© 2025 | Computer Engineering Department</i>
 </div>
