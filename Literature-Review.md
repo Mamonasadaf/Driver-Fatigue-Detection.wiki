@@ -38,9 +38,33 @@ Applications and Methods*
 | **Latency** | Low | **Real-time** (~15-20 FPS optimized) |
 
 ## 4. References
-1.  *Driver Drowsiness Detection System*, [Author Name], 2024.
-2.  *Real-time Eye Blink Detection using Facial Landmarks*, Soukupová and Čech, 2016.
-3.  [Include other references from your bibliography here]
+[1] B. Fu, F. Boutros, C.-T. Lin, and N. Damer, “A survey on drowsiness
+detection– modern applications and methods,” 2024. [Online]. Available:
+https://arxiv.org/abs/2408.12990
+[2] R. Florez, F. Palomino-Quispe, A. B. Alvarez, R. J. Coaquira-Castillo,
+and J. C. Herrera-Levano, “A real-time embedded system for driver
+drowsiness detection based on visual analysis of the eyes and mouth
+using convolutional neural network and mouth aspect ratio,” Sensors,
+vol. 24, no. 19, 2024. [Online]. Available: https://www.mdpi.com/1424
+8220/24/19/6261
+[3] N. Florian, D. Popescu, and A. Hossu, “Real-time tiredness
+detection
+system using nvidia jetson nano and opencv,”
+Procedia Computer Science, vol. 242, pp. 536–543, 2024,
+11th International Conference on Information Technology and
+Quantitative
+Management (ITQM 2024). [Online]. Available:
+https://www.sciencedirect.com/science/article/pii/S1877050924018209
+[4] P. Nithiyanandam, J. Sreemathy, and V. Pandi, “Driver drowsiness detec
+tion using machine learning algorithm,” 03 2022, pp. 01–05.
+[5] S. Rathod, T. Mali, Y. Jogani, N. Faldu, V. Odedra, and P. K. Barik,
+“Reald3: A real-time driver drowsiness detection scheme using machine
+learning,” in 2023 IEEE Wireless Antenna and Microwave Symposium
+(WAMS), 2023, pp. 1–5.
+[6] I. A. Fouad, “A robust and efficient eeg-based drowsiness detection
+system using different machine learning algorithms,” Ain Shams
+Engineering Journal, vol. 14, no. 3, p. 101895, 2023. [Online]. Available:
+https://www.sciencedirect.com/science/article/pii/S209044792200206
 
 ---
-*For a detailed breakdown of the mathematical models and citation list, please refer to the [Full PDF Document](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/Drowsiness-Detection-System/doc/Project_Reports/Literature_review.pdf).*
+*For a detailed breakdown of the mathematical models and citation list, please refer to the [Full PDF Document](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project_Reports/Literature_review.pdf).*
