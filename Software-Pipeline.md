@@ -1,46 +1,156 @@
-⚙️ Software Pipeline
-This page explains the step-by-step logic of our driver safety system. The software is designed to "watch" the driver and make intelligent decisions based on what it sees.
+# ⚙️ Software Pipeline
 
-1. The Big Picture
-The system works in a continuous loop: See → Analyze → Decide.
+This document explains the **step-by-step logic** of the driver safety system.  
+The software continuously *watches the driver* and makes intelligent decisions based on visual input.
 
-See: The camera captures a video frame.
+---
 
-Analyze: The computer finds the eyes and checks them using two different methods (Math & AI).
+## 1. The Big Picture
 
-Decide: If the eyes stay closed for too long, it triggers the alarm.
+The system operates in a continuous loop:
 
-2. Step-by-Step Workflow
-Step 1: Getting the Video
-What happens: The system turns on the Jetson Nano's camera.
+See → Analyze → Decide
 
-The Code: It uses a special tool called "GStreamer" to grab images very quickly without slowing down the main processor.
+yaml
+Copy code
 
-Step 2: Finding the Face
-What happens: Before it can check for drowsiness, the system needs to know where the driver is. It scans the entire image to find a face.
+### See
+- The camera captures a video frame.
 
-The Details: Once it finds a face, it places "dots" (landmarks) on key features like the eyes, nose, and mouth. This lets us know exactly where the eyelids are.
+### Analyze
+- The system locates the driver’s eyes.
+- Eye status is evaluated using **two parallel methods**:
+  - Mathematical geometry
+  - Artificial Intelligence (CNN)
 
-Step 3: The "Double-Check" Analysis
-To prevent false alarms, we use two methods to check the eyes at the same time:
+### Decide
+- If the eyes remain closed beyond a defined time threshold, an alarm is triggered.
 
-Method A: The Geometry Check (Math)
+---
 
-The system measures the physical distance between the top and bottom eyelids.
+## 2. Step-by-Step Workflow
 
-If the distance is very small, it assumes the eye is closed (this is called the EAR score).
+### Step 1: Getting the Video
 
-Method B: The Visual Check (AI)
+**What Happens**
+- The system initializes the Jetson Nano camera.
+- Video frames are continuously captured.
 
-The system takes a tiny picture of just the eye region.
+**Implementation Detail**
+- Uses **GStreamer** for high-speed frame acquisition.
+- Minimizes CPU load to maintain real-time performance.
 
-It sends this picture to our CNN (Artificial Intelligence).
+---
 
-The AI looks at the picture and predicts: "I am 90% sure this eye is Closed".
+### Step 2: Finding the Face
 
-Step 4: Making the Decision
-The Logic: The system combines the results from Method A and Method B.
+**What Happens**
+- The system scans each frame to detect a human face.
 
-The Rule: If EITHER the Math Check says "Closed" OR the AI Check says "Closed", the system starts a timer.
+**How It Works**
+- Once a face is detected:
+  - Facial **landmarks** are placed on key features:
+    - Eyes
+    - Nose
+    - Mouth
+- These landmarks precisely define eyelid positions for analysis.
 
-The Alarm: If the "Closed" state lasts longer than 0.5 seconds, the system decides the driver is drowsy and triggers the alert text/sound.
+---
+
+### Step 3: The "Double-Check" Analysis
+
+To reduce false alarms, **two independent methods** evaluate eye status simultaneously.
+
+---
+
+#### Method A: Geometry Check (Math-Based)
+
+**Process**
+- Measures the vertical distance between the upper and lower eyelids.
+
+**Metric Used**
+- **EAR (Eye Aspect Ratio)**
+
+**Decision Rule**
+- If the eyelid distance is below a threshold:
+  - Eye is classified as **Closed**
+
+---
+
+#### Method B: Visual Check (AI-Based)
+
+**Process**
+- Extracts a cropped image of the eye region.
+- Sends it to a trained **CNN model**.
+
+**AI Output**
+- Produces a probability score, for example:
+Closed: 90%
+Open: 10%
+
+yaml
+Copy code
+
+**Decision Rule**
+- If the probability of "Closed" exceeds the confidence threshold:
+- Eye is classified as **Closed**
+
+---
+
+### Step 4: Making the Decision
+
+**Decision Logic**
+- Results from **both methods** are combined.
+
+**Trigger Condition**
+- If **EITHER**:
+- Geometry Check = Closed  
+**OR**
+- AI Check = Closed  
+
+→ Start a **closure timer**
+
+---
+
+### Alarm Activation
+
+**Threshold**
+- Eye remains in "Closed" state for **> 0.5 seconds**
+
+**System Action**
+- Driver is classified as **Drowsy**
+- Triggers:
+- Alert text
+- Audible warning
+
+---
+
+## 3. Summary Flow
+
+Camera Frame
+↓
+Face Detection
+↓
+Eye Landmark Localization
+↓
++---------------------------+
+| Geometry Check (EAR) |
+| AI Check (CNN Prediction) |
++---------------------------+
+↓
+Decision Logic
+↓
+Timer (> 0.5s)
+↓
+🚨 Drowsiness Alert
+
+yaml
+Copy code
+
+---
+
+**Design Goal:**  
+✔ Real-time  
+✔ Redundant verification  
+✔ Low false-positive rate  
+✔ Reliable driver safety monitoring  
