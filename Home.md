@@ -1,9 +1,9 @@
 # 🚗 Driver Fatigue Detection System Dashboard
 
-> **Status:** 🟢 Active Development | **Phase:** Deployment & Optimization | **Platform:** NVIDIA Jetson Nano
+> **Status:** 🟢 Active Development | **Phase:** Deployment & Testing | **Platform:** NVIDIA Jetson Nano
 
 ## 🎯 Project Overview
-This project implements a real-time **Driver Drowsiness Detection System** using Deep Learning and Computer Vision. Designed for embedded edge devices, it utilizes **MediaPipe FaceMesh** for landmark detection and a custom **lightweight CNN** for eye-state classification.
+This project implements a real-time **Driver Drowsiness Detection System** using Deep Learning and Computer Vision. Designed for embedded edge devices, it utilizes a custom **lightweight CNN** for eye-state classification.
 
 | Quick Stats | Value |
 | :--- | :--- |
