@@ -1,30 +1,36 @@
-# Driver Fatigue Detection System
+<div align="center">
 
-**Welcome to the official documentation hub.**
-This project utilizes computer vision and facial landmarks to detect driver drowsiness in real-time.
+# 🚘 Driver Fatigue Detection System
+### Real-time Computer Vision Project | Final Year Design
 
----
+![Status](https://img.shields.io/badge/Project_Status-On_Track-success?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Hardware-Jetson_Nano-blue?style=for-the-badge)
+![Domain](https://img.shields.io/badge/Domain-Computer_Vision-blueviolet?style=for-the-badge)
 
-## 🧭 Documentation Dashboard
-
-| **🚀 Getting Started** | **🧠 System Architecture** |
-| :--- | :--- |
-| Learn how to install and run the system on your local machine.<br><br>👉 **[[Installation Guide]]**<br>👉 [View README](./blob/main/README.md) | detailed breakdown of the flow, logic, and hardware integration.<br><br>👉 **[[System Architecture]]**<br>👉 [View Flow Diagram](./blob/main/doc/Ongoing%20Documentation/Flow_diagram.png) |
-
-| **📚 Research & References** | **📝 Project Reports** |
-| :--- | :--- |
-| Access the core research papers and survey data backing this project.<br><br>👉 **[[Research & References]]**<br>📄 [State of Art](./blob/main/doc/3%20main%20papers/State%20of%20art.pdf) | Official documentation, feasibility studies, and literature reviews.<br><br>👉 **[[Project Reports]]**<br>📄 [Feasibility Report](./blob/main/doc/Project%20Reports/Feasibility_Report.docx) |
-
-| **📅 Development Log** | **🤝 Contribution** |
-| :--- | :--- |
-| Track the daily progress and updates via our dev logbook.<br><br>👉 [View Logbook](./blob/main/doc/Project%20Reports/logbook.md) | Guidelines for contributing to this repository.<br><br>👉 [Contributing Guidelines](./blob/main/CONTRIBUTING.md) |
+<br>
+</div>
 
 ---
 
-## 📂 Quick File Access
-* **Main Script:** `main.py` (Root)
-* **Documentation:** [`doc/`](./blob/main/doc)
-* **Papers:** [`doc/3 main papers/`](./blob/main/doc/3%20main%20papers)
+## 📌 Project Abstract
+This system utilizes computer vision and facial landmark detection to monitor driver alertness in real-time. Designed for embedded systems like the **Jetson Nano**, it analyzes the **Eye Aspect Ratio (EAR)** to detect drowsiness and prevent potential road accidents.
 
 ---
-*Maintained by @Mamonasadaf*
+
+## 🧭 Project Deliverables & Documentation
+
+Access the core project files, research papers, and architectural diagrams below.
+
+| **📚 Literature & Research** | **🧠 System Engineering** |
+| :--- | :--- |
+| *Foundational research and state-of-the-art analysis.*<br><br>📄 **[State of Art Paper](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/3%20main%20papers/State%20of%20art.pdf)**<br>📄 **[Survey Paper](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/3%20main%20papers/survey.paper.pdf)**<br>📄 **[Reference Paper 1](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/3%20main%20papers/main_paper1.pdf)** | *Design logic, flowcharts, and hardware specs.*<br><br>📐 **[[System Architecture]]**<br>🖼️ **[System Flow Diagram](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Ongoing%20Documentation/Flow_diagram.png)**<br>⚡ **[Jetson Nano Implementation](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Ongoing%20Documentation/Jetson_Nano_Drowsiness_Fea...)** |
+
+| **📑 Formal Reports** | **📅 Project Management** |
+| :--- | :--- |
+| *Submission documents and reviews.*<br><br>📝 **[Feasibility Report](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/Feasibility_Report.docx)**<br>📖 **[Literature Review](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/Literature%20review.%20(1).pdf)** | *Timeline tracking and progress logs.*<br><br>📓 **[Development Logbook](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/logbook.md)**<br>📊 **[[Results & Testing]]** |
+
+---
+
+<div align="center">
+<i>Department of Computer Engineering | 2025</i>
+</div>
