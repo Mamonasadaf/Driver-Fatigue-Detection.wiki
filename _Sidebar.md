@@ -1,17 +1,26 @@
-### 🏠 **[Project Dashboard](Home)**
+```markdown
+# 📊 Dashboard
+* [**Home (Project Status)**](Home)
 
-### 🧠 System Design
-* [📐 System Architecture](System-Architecture)
-* [🛠️ Hardware Architecture](Hardware-Architecture)
-* [💾 Dataset Explanation](Dataset-Explanation)
+# 🚀 Getting Started
+* [Installation Guide](Installation-Guide)
+* [Hardware Setup (Jetson Nano)](Hardware-Setup)
+* [Usage & Demo](Usage-and-Demo)
 
-### 🔬 Research & Docs
-* [📂 **Documentation Hub**](Documentation-Hub)
-* [🌍 Impact & Usage](Impact-&-Usage)
-* [✅ Simulation & Testing](Simulation-&-Testing)
+# 🧠 Data & Model
+* [**The MRL Eye Dataset**](The-MRL-Eye-Dataset)
+* [CNN Model Architecture](CNN-Model-Architecture)
+* [FaceMesh & Preprocessing](FaceMesh-and-Preprocessing)
 
-### 📂 Quick Access
-* [📄 Literature Review (PDF)](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Project%20Reports/Literature%20review.%20%20(1).pdf)
-* [📈 Results Folder](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Results)
-* [📓 Dev Logbook](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/logbook.md)
-* [👋 Contributing](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/CONTRIBUTING.md)
+# ⚙️ System Architecture
+* [System Workflow](System-Workflow)
+* [Software Pipeline](Software-Pipeline)
+
+# 📈 Results & Analysis
+* [Feasibility Report](Feasibility-Report)
+* [Performance Metrics](Performance-Metrics)
+* [Literature Review](Literature-Review)
+
+# 👥 Project Mgmt
+* [Team & Roles](Team-and-Roles)
+* [Development Logbook](Development-Logbook)
