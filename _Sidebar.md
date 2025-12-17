@@ -22,4 +22,4 @@
 
 # 👥 Project Mgmt
 * [Team & Roles](Team-and-Roles)
-* [**Development Logbook** 📄](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/Drowsiness-Detection-System/doc/logbook.md)
+* [**Development Logbook** 📄](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main//doc/logbook.md)
