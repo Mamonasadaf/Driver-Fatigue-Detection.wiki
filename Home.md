@@ -13,9 +13,9 @@ This project implements a real-time **Driver Drowsiness Detection System** using
 | **Current Accuracy** | ~96% (Validation) |
 
 ## 📂 Repository Shortcuts
-* **Source Code:** [View `src_code/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Drowsiness-Detection-System/src_code)
-* **Documentation:** [View `doc/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Drowsiness-Detection-System/doc)
-* **Datasets:** [View `data/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Drowsiness-Detection-System/data)
+* **Source Code:** [View `src_code/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/src_code)
+* **Documentation:** [View `doc/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/doc)
+* **Datasets:** [View `data/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/data)
 
 ## 🏗 Architecture Snapshot
 The system follows a multi-stage pipeline:
