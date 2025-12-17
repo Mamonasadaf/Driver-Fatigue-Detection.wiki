@@ -1,4 +1,3 @@
-```markdown
 # 📊 Dashboard
 * [**Home (Project Status)**](Home)
 
