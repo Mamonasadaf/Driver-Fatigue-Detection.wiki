@@ -3,7 +3,7 @@
 The project operates on a sequential processing pipeline designed to minimize latency on the Jetson Nano.
 
 ## 1. Flow Diagram
-![Flow Diagram](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/Drowsiness-Detection-System/doc/Ongoing_Documentation/Flow_diagram.png?raw=true)
+![Flow Diagram](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/Ongoing_Documentation/Flow_diagram.png?raw=true)
 
 ## 2. Process Steps
 
