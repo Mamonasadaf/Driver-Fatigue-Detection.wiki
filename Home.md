@@ -1,36 +1,29 @@
-<div align="center">
+# 🚗 Driver Fatigue Detection System Dashboard
 
-# 🚘 Driver Fatigue Detection System
-### Real-time Drowsiness Monitoring on Edge AI
+> **Status:** 🟢 Active Development | **Phase:** Deployment & Optimization | **Platform:** NVIDIA Jetson Nano
 
-![Hardware](https://img.shields.io/badge/Hardware-Jetson_Nano_4GB-green?style=for-the-badge&logo=nvidia)
-![Camera](https://img.shields.io/badge/Sensor-Raspberry_Pi_Cam_V2-red?style=for-the-badge&logo=raspberrypi)
-![Status](https://img.shields.io/badge/Status-Presentation_Ready-blue?style=for-the-badge)
+## 🎯 Project Overview
+This project implements a real-time **Driver Drowsiness Detection System** using Deep Learning and Computer Vision. Designed for embedded edge devices, it utilizes **MediaPipe FaceMesh** for landmark detection and a custom **lightweight CNN** for eye-state classification.
 
-<br>
-</div>
-
----
-
-## 📌 Executive Summary
-This project implements a robust driver safety system using computer vision. Deployed on the **NVIDIA Jetson Nano**, it processes video feeds in real-time to identify signs of fatigue (drowsiness) and triggers immediate alerts to prevent accidents.
-
----
-
-## 🧭 Project Portal
-
-Select a module below to view detailed documentation.
-
-| **🛠️ Hardware & Architecture** | **📊 Results & Performance** |
+| Quick Stats | Value |
 | :--- | :--- |
-| *Details on the Jetson Nano integration and system logic.*<br><br>🖥️ **[[Hardware Architecture]]**<br>*(Jetson Nano 4GB + Pi Cam V2)*<br><br>📐 **[[System Architecture]]**<br>*(Flowcharts & Logic)* | *Testing metrics, accuracy graphs, and outcomes.*<br><br>📈 **[View Results Folder](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Results)**<br>✅ **[[Simulation & Testing]]** |
+| **Target Hardware** | NVIDIA Jetson Nano (4GB) |
+| **Input** | IR / RGB Camera |
+| **Key Algorithms** | CNN, EAR (Eye Aspect Ratio), MAR (Mouth Aspect Ratio) |
+| **Current Accuracy** | ~96% (Validation) |
 
-| **📚 Documentation & Research** | **🚀 Project Significance** |
-| :--- | :--- |
-| *Academic background and process logs.*<br><br>📂 **[[Documentation Hub]]**<br>*(Literature Review, Logs, Survey)*<br><br>📓 **[Development Logbook](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/blob/main/doc/logbook.md)** | *Why this project matters and how it compares to others.*<br><br>🌍 **[[Impact & Usage]]**<br>*(Applications & Comparison)*<br><br>💾 **[[Dataset Explanation]]** |
+## 📂 Repository Shortcuts
+* **Source Code:** [View `src_code/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Drowsiness-Detection-System/src_code)
+* **Documentation:** [View `doc/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Drowsiness-Detection-System/doc)
+* **Datasets:** [View `data/`](https://github.com/Mamonasadaf/Driver-Fatigue-Detection/tree/main/Drowsiness-Detection-System/data)
 
----
+## 🏗 Architecture Snapshot
+The system follows a multi-stage pipeline:
+1.  **Frame Acquisition** (CSI/USB Cam)
+2.  **Face Detection** (MediaPipe)
+3.  **ROI Extraction** (Left/Right Eye)
+4.  **State Classification** (CNN + Geometric Ratios)
+5.  **Alert Triggering** (Audio/Visual)
 
-<div align="center">
-<i>© 2025 | Computer Engineering Department</i>
-</div>
+
+*(Refer to `doc/Ongoing_Documentation/Flow_diagram.png` for the full schematic)*
